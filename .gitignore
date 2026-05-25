@@ -1,0 +1,26 @@
+# Local memory data: contains private conversation history and local project context
+.memory/*.jsonl
+.memory/*.sqlite
+.memory/*.sqlite-shm
+.memory/*.sqlite-wal
+!.memory/README.md
+!.memory/example-*.jsonl
+
+# Secrets and local config
+.env
+.env.*
+*.pem
+*.key
+*.token
+
+# Dependencies / build artifacts
+node_modules/
+dist/
+build/
+coverage/
+
+# Logs and OS/editor files
+*.log
+.DS_Store
+.vscode/
+.idea/
